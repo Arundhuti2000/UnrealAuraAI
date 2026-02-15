@@ -1,0 +1,4 @@
+mcp
+google-generativeai
+streamlit
+watchdog
